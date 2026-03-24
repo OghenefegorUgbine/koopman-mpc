@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Data files (large numpy arrays)
+data/X.npy
+data/X_next.npy
+data/U.npy
+
+# Trained model weights
+model/koopman_model.pth
+
+# Generated plots
+data/*.png
+model/*.png
+control/*.png
+
+# Control results
+control/states.npy
+control/inputs.npy
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Anaconda
+.conda/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
